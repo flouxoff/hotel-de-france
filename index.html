@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Hôtel de France - Aix-en-Provence | Hôtel 3★ & Restaurant Étoilé
+    </title>
+    <meta
+      name="description"
+      content="Hôtel de France, hôtel 3 étoiles à Aix-en-Provence avec restaurant étoilé, spa, hammam et piscine. Réservation en ligne."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="header-container">
+        <a href="#" class="logo">
+          <span class="logo-icon">◆</span>
+          <div class="logo-text">
+            <span class="logo-name">Hôtel de France</span>
+            <span class="logo-city">Aix-en-Provence</span>
+          </div>
+        </a>
+        <nav class="nav" id="nav">
+          <ul class="nav-list">
+            <li><a href="#accueil" class="nav-link">Accueil</a></li>
+            <li><a href="#chambres" class="nav-link">Chambres</a></li>
+            <li><a href="#restaurant" class="nav-link">Restaurant</a></li>
+            <li><a href="#spa" class="nav-link">Spa & Bien-être</a></li>
+            <li>
+              <a href="#reservation" class="nav-link btn-reserver">Réserver</a>
+            </li>
+          </ul>
+        </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+      <div class="hero-background">
+        <img
+          src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Hôtel de France - Façade"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="stars">★★★</span>
+          <span>Hôtel 3 Étoiles</span>
+        </div>
+        <h1 class="hero-title">L'Art de Vivre<br />à Aix-en-Provence</h1>
+        <p class="hero-subtitle">
+          Un sanctuaire d'élégance au cœur de la campagne Aixoise
+        </p>
+        <div class="hero-cta">
+          <a href="#reservation" class="btn btn-primary">Réserver maintenant</a>
+          <a href="#chambres" class="btn btn-outline">Découvrir nos chambres</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Découvrir</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro">
+      <div class="container">
+        <div class="intro-content">
+          <span class="section-tag">Bienvenue au Hôtel de France</span>
+          <h2 class="section-title">Une Tradition d'Excellence depuis 1850</h2>
+          <p class="section-text">
+            Niché au bord d'Aix-en-Provence, l'Hôtel de France incarne l'art de
+            vivre provençal. Entre patrimoine architectural et confort moderne,
+            notre établissement vous invite à découvrir une expérience unique où
+            chaque détail a été pensé pour votre bien-être.
+          </p>
+          <div class="intro-features">
+            <div class="feature-item">
+              <i class="fas fa-concierge-bell"></i>
+              <span>Service 24h/24</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-wifi"></i>
+              <span>Wi-Fi Haut Débit</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-parking"></i>
+              <span>Parking Privé</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-wine-glass"></i>
+              <span>Room Service</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chambres Section -->
+    <section class="chambres" id="chambres">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Nos Hébergements</span>
+          <h2 class="section-title">Chambres & Suites</h2>
+          <p class="section-subtitle">
+            Trois univers distintos pour répondre à vos attentes
+          </p>
+        </div>
+        <div class="chambres-grid">
+          <!-- Chambre Charme -->
+          <div class="chambre-card">
+            <div class="chambre-image">
+              <img
+                src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80"
+                alt="Chambre Charme"
+              />
+              <div class="chambre-badge">25m²</div>
+            </div>
+            <div class="chambre-content">
+              <h3>Chambre Charme</h3>
+              <p class="chambre-desc">
+                Une atmosphère douce et chaleureuse avec vue sur notre jardin
+                intérieur
+              </p>
+              <ul class="chambre-equipements">
+                <li><i class="fas fa-bed"></i> Lit King Size</li>
+                <li><i class="fas fa-tree"></i> Vue Jardin</li>
+                <li><i class="fas fa-bath"></i> Salle de bain marble</li>
+                <li><i class="fas fa-tv"></i> Smart TV 55"</li>
+              </ul>
+              <div class="chambre-footer">
+                <div class="chambre-price">
+                  <span class="price-amount">180€</span>
+                  <span class="price-unit">/nuit</span>
+                </div>
+                <button
+                  class="btn btn-small"
+                  onclick="selectChambre('charme', 180)"
+                >
+                  Sélectionner
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chambre Prestige -->
+          <div class="chambre-card featured">
+            <div class="chambre-image">
+              <img
+                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80"
+                alt="Chambre Prestige"
+              />
+              <div class="chambre-badge">35m²</div>
+              <div class="chambre-featured-badge">Popular</div>
+            </div>
+            <div class="chambre-content">
+              <h3>Chambre Prestige</h3>
+              <p class="chambre-desc">
+                Élégance raffinée avec balcon privé et vue sur les toits d'Aix
+              </p>
+              <ul class="chambre-equipements">
+                <li><i class="fas fa-bed"></i> Lit King Size</li>
+                <li><i class="fas fa-city"></i> Vue Ville</li>
+                <li><i class="fas fa-bath"></i> Balcon Privé</li>
+                <li><i class="fas fa-spa"></i> Minibar Premium</li>
+              </ul>
+              <div class="chambre-footer">
+                <div class="chambre-price">
+                  <span class="price-amount">280€</span>
+                  <span class="price-unit">/nuit</span>
+                </div>
+                <button
+                  class="btn btn-small"
+                  onclick="selectChambre('prestige', 280)"
+                >
+                  Sélectionner
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Suite -->
+          <div class="chambre-card">
+            <div class="chambre-image">
+              <img
+                src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80"
+                alt="Suite"
+              />
+              <div class="chambre-badge">60m²</div>
+            </div>
+            <div class="chambre-content">
+              <h3>La Suite</h3>
+              <p class="chambre-desc">
+                Un espace d'exception avec salon privé, terrasse et jacuzzi
+                privatif
+              </p>
+              <ul class="chambre-equipements">
+                <li><i class="fas fa-couch"></i> Salon Séparé</li>
+                <li><i class="fas fa-hot-tub"></i> Jacuzzi Privé</li>
+                <li><i class="fas fa-umbrella-beach"></i> Terrasse</li>
+                <li><i class="fas fa-gem"></i> Service Majordome</li>
+              </ul>
+              <div class="chambre-footer">
+                <div class="chambre-price">
+                  <span class="price-amount">450€</span>
+                  <span class="price-unit">/nuit</span>
+                </div>
+                <button
+                  class="btn btn-small"
+                  onclick="selectChambre('suite', 450)"
+                >
+                  Sélectionner
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Restaurant Section -->
+    <section class="restaurant" id="restaurant">
+      <div class="container">
+        <div class="restaurant-grid">
+          <div class="restaurant-image">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+              alt="Restaurant Le Clos des Arts"
+            />
+            <div class="restaurant-badge">
+              <i class="fas fa-star"></i>
+              <span>Étoilé Michelin</span>
+            </div>
+          </div>
+          <div class="restaurant-content">
+            <span class="section-tag">Restaurant Le Clos des Arts</span>
+            <h2 class="section-title">Saveurs Provençales d'Exception</h2>
+            <p class="restaurant-desc">
+              Notre chef propose une cuisine créative qui sublime les produits
+              locaux de Provence. Chaque plat est une œuvre d'art, un voyage
+              gustatif inoubliable.
+            </p>
+            <div class="restaurant-info">
+              <div class="info-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <strong>Horaires</strong>
+                  <span>12h-14h / 19h-22h</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-leaf"></i>
+                <div>
+                  <strong>Cuisine</strong>
+                  <span>Provençale & Française</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-chair"></i>
+                <div>
+                  <strong>Capacité</strong>
+                  <span>40 couverts</span>
+                </div>
+              </div>
+            </div>
+            <div class="restaurant-menu-preview">
+              <h4>Menu Dégustation</h4>
+              <ul>
+                <li>✦ Mise en bouche du chef</li>
+                <li>✦ Entrée de saison</li>
+                <li>✦ Plat principal</li>
+                <li>✦ Dessert signature</li>
+              </ul>
+              <span class="menu-price">65€ / personne</span>
+            </div>
+            <a href="#reservation" class="btn btn-primary"
+              >Réserver une table</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spa & Bien-être Section -->
+    <section class="spa" id="spa">
+      <div class="container">
+        <div class="section-header light">
+          <span class="section-tag">Espace Bien-être</span>
+          <h2 class="section-title">Spa & Relaxation</h2>
+          <p class="section-subtitle">
+            Offrez-vous un moment de détente absolue
+          </p>
+        </div>
+        <div class="spa-grid">
+          <div class="spa-card">
+            <div class="spa-image">
+              <img
+                src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80"
+                alt="Piscine"
+              />
+            </div>
+            <div class="spa-content">
+              <i class="fas fa-swimming-pool"></i>
+              <h3>Piscine Extérieure</h3>
+              <p>
+                Chauffée à 28°C, notre piscine à débordement offre une vue
+                imprenable sur les collines provençales.
+              </p>
+              <span class="spa-info">Ouverte 7h-21h</span>
+            </div>
+          </div>
+          <div class="spa-card">
+            <div class="spa-image">
+              <img
+                src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80"
+                alt="Spa"
+              />
+            </div>
+            <div class="spa-content">
+              <i class="fas fa-spa"></i>
+              <h3>Spa & Soins</h3>
+              <p>
+                Soins visages et corps avec des produits biologiques provençaux.
+                Massages relaxants et thérapeutiques.
+              </p>
+              <span class="spa-info">Sur réservation</span>
+            </div>
+          </div>
+          <div class="spa-card">
+            <div class="spa-image">
+              <img
+                src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=600&q=80"
+                alt="Hammam"
+              />
+            </div>
+            <div class="spa-content">
+              <i class="fas fa-cloudsteam"></i>
+              <h3>Hammam</h3>
+              <p>
+                Plongez dans l'atmosphère ancestrale de notre hammam marbré,
+                idéal pour détoxifier votre corps.
+              </p>
+              <span class="spa-info">Ouvert 10h-20h</span>
+            </div>
+          </div>
+          <div class="spa-card">
+            <div class="spa-image">
+              <img
+                src="https://images.unsplash.com/photo-1660735699345-acf9a94cb271?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="Sauna"
+              />
+            </div>
+            <div class="spa-content">
+              <i class="fas fa-fire"></i>
+              <h3>Sauna</h3>
+              <p>
+                Sauna finlandais en bois de cèdre, pour une expérience de
+                chaleur sèche régénérante.
+              </p>
+              <span class="spa-info">Ouvert 10h-20h</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Équipements -->
+    <section class="equipements">
+      <div class="container">
+        <div class="equipements-content">
+          <span class="section-tag">Pour Votre Comfort</span>
+          <h2 class="section-title">Nos Équipements</h2>
+          <div class="equipements-list">
+            <div class="equipement-item">
+              <i class="fas fa-dumbbell"></i>
+              <span>Salle de Sport</span>
+            </div>
+            <div class="equipement-item">
+              <i class="fas fa-concierge-bell"></i>
+              <span>Réception 24h</span>
+            </div>
+            <div class="equipement-item">
+              <i class="fas fa-car"></i>
+              <span>Voiturier</span>
+            </div>
+            <div class="equipement-item">
+              <i class="fas fa-dog"></i>
+              <span>Animaux Acceptés</span>
+            </div>
+            <div class="equipement-item">
+              <i class="fas fa-coffee"></i>
+              <span>Bar Lounge</span>
+            </div>
+            <div class="equipement-item">
+              <i class="fas fa-baby"></i>
+              <span>Chambre Familiale</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Réservation -->
+    <section class="reservation" id="reservation">
+      <div class="container">
+        <div class="reservation-wrapper">
+          <div class="reservation-header">
+            <span class="section-tag">Réservation</span>
+            <h2 class="section-title">Réservez Votre Séjour</h2>
+            <p class="reservation-subtitle">
+              Choisissez vos dates et personnalisez votre expérience
+            </p>
+          </div>
+
+          <form class="reservation-form" id="reservationForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="arrivee">Date d'arrivée</label>
+                <input type="date" id="arrivee" name="arrivee" required />
+              </div>
+              <div class="form-group">
+                <label for="depart">Date de départ</label>
+                <input type="date" id="depart" name="depart" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="chambre">Type de chambre</label>
+                <select id="chambre" name="chambre" required>
+                  <option value="">Sélectionner...</option>
+                  <option value="charme" data-price="180">
+                    Chambre Charme - 180€/nuit
+                  </option>
+                  <option value="prestige" data-price="280">
+                    Chambre Prestige - 280€/nuit
+                  </option>
+                  <option value="suite" data-price="450">
+                    La Suite - 450€/nuit
+                  </option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="personnes">Nombre de personnes</label>
+                <select id="personnes" name="personnes" required>
+                  <option value="1">1 personne</option>
+                  <option value="2" selected>2 personnes</option>
+                  <option value="3">3 personnes</option>
+                  <option value="4">4 personnes</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group full">
+              <label>Options de séjour</label>
+              <div class="options-grid">
+                <label class="option-card">
+                  <input type="radio" name="option" value="aucune" checked />
+                  <span class="option-content">
+                    <i class="fas fa-ban"></i>
+                    <span class="option-name">Standard</span>
+                    <span class="option-price">Inclus</span>
+                  </span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="option" value="petit_dej" />
+                  <span class="option-content">
+                    <i class="fas fa-coffee"></i>
+                    <span class="option-name">Petit-déjeuner</span>
+                    <span class="option-price">+25€/pers</span>
+                  </span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="option" value="demi_pension" />
+                  <span class="option-content">
+                    <i class="fas fa-utensils"></i>
+                    <span class="option-name">Demi-pension</span>
+                    <span class="option-price">+65€/pers</span>
+                  </span>
+                </label>
+                <label class="option-card">
+                  <input type="radio" name="option" value="all_inclusive" />
+                  <span class="option-content">
+                    <i class="fas fa-crown"></i>
+                    <span class="option-name">All Inclusive</span>
+                    <span class="option-price">+95€/pers</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group full">
+              <label for="nom">Nom complet</label>
+              <input
+                type="text"
+                id="nom"
+                name="nom"
+                placeholder="Votre nom"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="votre@email.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="telephone">Téléphone</label>
+                <input
+                  type="tel"
+                  id="telephone"
+                  name="telephone"
+                  placeholder="+33 6 00 00 00 00"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group full">
+              <label for="message">Message (optionnel)</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                placeholder="Demandes spéciales, allergies, etc."
+              ></textarea>
+            </div>
+
+            <div class="reservation-summary" id="summary">
+              <h4>Récapitulatif</h4>
+              <div class="summary-line">
+                <span>Total estimé:</span>
+                <span class="summary-total" id="totalPrice">0€</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-large">
+              <i class="fas fa-calendar-check"></i>
+              Confirmer la réservation
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-tag">Contactez-nous</span>
+            <h2 class="section-title">Nous Trouver</h2>
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <strong>Adresse</strong>
+                  <span>13100 Aix-en-Provence</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <strong>Téléphone</strong>
+                  <span>00 00 00 00 00</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <strong>Email</strong>
+                  <span>contact@hoteldefrance-aix.fr</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                  <strong>Réception</strong>
+                  <span>Ouverte 24h/24</span>
+                </div>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="TripAdvisor"
+                ><i class="fab fa-tripadvisor"></i
+              ></a>
+            </div>
+          </div>
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2904.196478924431!2d5.445315315476814!3d43.52914647913584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12c98c5e3a2077a1%3A0x1c1c3c1c3c1c3c1c!2sCours%20Mirabeau%2C%20Aix-en-Provence!5e0!3m2!1sfr!2sfr!4v1234567890!5m2!1sfr!2sfr"
+              width="100%"
+              height="100%"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="logo">
+              <span class="logo-icon">◆</span>
+              <div class="logo-text">
+                <span class="logo-name">Hôtel de France</span>
+                <span class="logo-city">Aix-en-Provence</span>
+              </div>
+            </a>
+            <p>
+              Un établissement d'exception au cœur de la Provence depuis 1850.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#accueil">Accueil</a></li>
+              <li><a href="#chambres">Chambres</a></li>
+              <li><a href="#restaurant">Restaurant</a></li>
+              <li><a href="#spa">Spa</a></li>
+              <li><a href="#reservation">Réserver</a></li>
+            </ul>
+          </div>
+          <div class="footer-links">
+            <h4>Légal</h4>
+            <ul>
+              <li><a href="#">Mentions légales</a></li>
+              <li><a href="#">CGV</a></li>
+              <li><a href="#">Politique de confidentialité</a></li>
+              <li><a href="#">Plan du site</a></li>
+            </ul>
+          </div>
+          <div class="footer-newsletter">
+            <h4>Newsletter</h4>
+            <p>Recevez nos offres spéciales</p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Votre email" />
+              <button type="submit"><i class="fas fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Hôtel de France - Tous droits réservés</p>
+          <p class="footer-stars">★★★ Hôtel 3 Étoiles</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal de confirmation -->
+    <div class="modal" id="confirmationModal">
+      <div class="modal-content">
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+        <div class="modal-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h3>Réservation confirmée !</h3>
+        <p>
+          Merci pour votre réservation. Un email de confirmation vous a été
+          envoyé.
+        </p>
+        <div class="modal-details" id="modalDetails"></div>
+        <button class="btn btn-primary" onclick="closeModal()">Fermer</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
